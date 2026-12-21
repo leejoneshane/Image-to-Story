@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif TC", serif;
+}
+
+body {
+  @apply bg-[#fdfcfb] text-[#1a1a1a] selection:bg-emerald-100;
+}
+
+.markdown-body {
+  @apply font-serif leading-relaxed text-lg space-y-4;
+}
+
+.markdown-body p:first-of-type {
+  @apply first-letter:text-5xl first-letter:font-bold first-letter:mr-3 first-letter:float-left first-letter:mt-1;
+}
+

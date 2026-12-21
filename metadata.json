@@ -1,0 +1,8 @@
+{
+  "name": "墨影故事 (Ink & Shadow Stories)",
+  "description": "上傳影像，讓 AI 為您撰寫並朗讀動人的故事開篇。支援繁體中文。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
